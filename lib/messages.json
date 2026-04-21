@@ -1,0 +1,50 @@
+{
+  "en": {
+    "validation": {
+      "emailPasswordRequired": "Email and password are required",
+      "nameEmailPasswordRequired": "Name, email and password are required",
+      "namePriceRequired": "Name and price are required"
+    },
+    "auth": {
+      "invalidCredentials": "Invalid credentials",
+      "emailAlreadyRegistered": "Email already registered",
+      "registeredSuccessfully": "User registered successfully",
+      "loginSuccessful": "Login successful",
+      "invalidOrExpiredToken": "Invalid or expired refresh token",
+      "userNotFound": "User not found",
+      "tokensRefreshed": "Tokens refreshed",
+      "unauthorized": "Unauthorized",
+      "invalidToken": "Invalid token"
+    },
+    "product": {
+      "forbidden": "Forbidden: admins only"
+    },
+    "server": {
+      "internalError": "Internal server error"
+    }
+  },
+  "bn": {
+    "validation": {
+      "emailPasswordRequired": "ইমেইল এবং পাসওয়ার্ড আবশ্যক",
+      "nameEmailPasswordRequired": "নাম, ইমেইল এবং পাসওয়ার্ড আবশ্যক",
+      "namePriceRequired": "নাম এবং মূল্য আবশ্যক"
+    },
+    "auth": {
+      "invalidCredentials": "ইমেইল বা পাসওয়ার্ড সঠিক নয়",
+      "emailAlreadyRegistered": "এই ইমেইল ইতিমধ্যে নিবন্ধিত",
+      "registeredSuccessfully": "ব্যবহারকারী সফলভাবে নিবন্ধিত হয়েছে",
+      "loginSuccessful": "লগইন সফল হয়েছে",
+      "invalidOrExpiredToken": "টোকেন অবৈধ বা মেয়াদোত্তীর্ণ",
+      "userNotFound": "ব্যবহারকারী পাওয়া যায়নি",
+      "tokensRefreshed": "টোকেন রিফ্রেশ হয়েছে",
+      "unauthorized": "অননুমোদিত",
+      "invalidToken": "অবৈধ টোকেন"
+    },
+    "product": {
+      "forbidden": "শুধুমাত্র অ্যাডমিনদের জন্য অনুমোদিত"
+    },
+    "server": {
+      "internalError": "সার্ভারে সমস্যা হয়েছে"
+    }
+  }
+}
